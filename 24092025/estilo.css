@@ -1,0 +1,14 @@
+     ol.custom-ol {
+      list-style-type: upper-roman; /* números romanos */
+      padding-left: 30px;
+    }
+
+     ul.disc {
+      list-style-type: disc; /* bolinha cheia */
+    }
+    ul.circle {
+      list-style-type: circle; /* círculo vazio */
+    }
+    ul.square {
+      list-style-type: square; /* quadrado */
+    }

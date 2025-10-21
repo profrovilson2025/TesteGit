@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label>Digite seu nome</label></td>
+                <td><input type="text" id="txtNome" name="txtNome" placeholder="Digite AQUI apenas o primeiro nome"></td>
+            </tr>
+            <tr>
+                <td><label>Digite seu sobrenome</label></td>
+                <td><input type="text" id="txtSobrenome" name="txtSobrenome"></td>
+            </tr>
+            <tr>
+                <td><label>Digite sua idade</label></td>
+                <td><input type="number" id="txtIdade" name="txtIdade"></td>
+            </tr>
+            <tr>
+                <td><label>Digite sua data de nascimento</label></td>
+                <td><input type="date" id="txtData" name="txtData"></td>
+            </tr>
+            <tr>
+                <td><label>Digite sua senha</label></td>
+                <td><input type="password" id="txtSenha" name="txtSenha"></td>
+            </tr>
+            <tr>
+                <td><label>Você Estuda?</label></td>
+                <td>
+                    <input type="radio" id="rdEstuda" name="rdEstuda">Sim
+                    <input type="radio" id="rdEstuda" name="rdEstuda">Não
+                </td>
+            </tr>
+            <tr>
+                <td><label>Você é maior de idade?</label></td>
+                <td>
+                    <input type="radio" id="rdIdade" name="rdIdade">Sim
+                    <input type="radio" id="rdIdade" name="rdIdade">Não
+                </td>
+            </tr>
+            <tr>
+                <td>Comentários</td>
+                <td><textarea></textarea></td>
+            </tr>
+             <tr>
+                <td><label>Escolha sua cidade</label></td>
+                <td>
+                    <select>
+                        <option>Selecione</option>
+                        <option>Santo André</option>
+                        <option>São Bernardo do Campo</option>
+                        <option>São Caetano do Sul</option>
+                        <option>Diadema</option>
+                        <option>Mauá</option>
+                        <option>Ribeirão Pires</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="button" id="btEnviar" name="btEnviar" value="Enviar">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

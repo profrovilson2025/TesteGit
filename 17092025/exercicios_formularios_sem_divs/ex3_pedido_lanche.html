@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercício 3 — Pedido de Lanche</title>
+</head>
+<body>
+  <h1>Exercício 3 — Pedido de Lanche</h1>
+
+  <form action="#" method="post" novalidate>
+    <label for="cliente">Nome do cliente</label><br>
+    <input id="cliente" name="cliente" type="text" required><br><br>
+
+    <label for="tamanho">Tamanho do lanche</label><br>
+    <select id="tamanho" name="tamanho" required>
+      <option value="" disabled selected>Selecione...</option>
+      <option value="pequeno">Pequeno</option>
+      <option value="medio">Médio</option>
+      <option value="grande">Grande</option>
+    </select><br><br>
+
+    <label for="qtd">Quantidade</label><br>
+    <input id="qtd" name="qtd" type="number" min="1" max="10" value="1" required><br>
+    <small>Entre 1 e 10 unidades.</small><br><br>
+
+    <fieldset>
+      <legend>Tipo de pão</legend>
+      <label><input type="radio" name="pao" value="frances" required> Francês</label><br>
+      <label><input type="radio" name="pao" value="brioche"> Brioche</label><br>
+      <label><input type="radio" name="pao" value="integral"> Integral</label>
+    </fieldset>
+    <br>
+
+    <label for="obs">Observações</label><br>
+    <textarea id="obs" name="obs" placeholder="Ex.: retirar cebola, maionese à parte..."></textarea><br><br>
+
+    <input type="submit" value="Finalizar Pedido">
+  </form>
+</body>
+</html>

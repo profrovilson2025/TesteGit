@@ -1,0 +1,24 @@
+
+<body>
+  <h1>Exercício 2 — Pesquisa de Satisfação</h1>
+  <form action="" method="post">
+    <label>Nome</label><br>
+    <input id="nome" name="nome" type="text" required>
+    <br><br>
+    <fieldset>
+      <legend>Nível de satisfação (selecione 1)</legend>
+      <label><input type="radio" name="satisfacao" value="pessimo" required> Péssimo</label><br>
+      <label><input type="radio" name="satisfacao" value="ruim"> Ruim</label><br>
+      <label><input type="radio" name="satisfacao" value="regular" checked> Regular</label><br>
+      <label><input type="radio" name="satisfacao" value="bom"> Bom</label><br>
+      <label><input type="radio" name="satisfacao" value="otimo"> Ótimo</label>
+    </fieldset>
+    <br>
+    <label>Comentários (opcional)</label><br>
+    <textarea id="comentarios" name="comentarios" maxlength="300" placeholder="Escreva seu comentário (até 300 caracteres)">
+    </textarea><br>
+    Limite: 300 caracteres.<br><br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpar">
+  </form>
+

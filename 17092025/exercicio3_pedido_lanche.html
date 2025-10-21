@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercício 3 - Pedido de Lanche</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Exercício 3 — Pedido de Lanche</h1>
+    <p class="desc">Use <code>select</code>, <code>number</code>, <code>radio</code> e <code>textarea</code>.</p>
+
+    <form action="#" method="post" novalidate>
+      <div class="group">
+        <label for="cliente">Nome do cliente</label>
+        <input id="cliente" name="cliente" type="text" required>
+      </div>
+
+      <div class="group">
+        <label for="tamanho">Tamanho do lanche</label>
+        <select id="tamanho" name="tamanho" required>
+          <option value="" disabled selected>Selecione...</option>
+          <option value="pequeno">Pequeno</option>
+          <option value="medio">Médio</option>
+          <option value="grande">Grande</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <label for="qtd">Quantidade</label>
+        <input id="qtd" name="qtd" type="number" min="1" max="10" value="1" required>
+        <span class="helper">Entre 1 e 10 unidades.</span>
+      </div>
+
+      <fieldset>
+        <legend>Tipo de pão</legend>
+        <label><input type="radio" name="pao" value="frances" required> Francês</label><br>
+        <label><input type="radio" name="pao" value="brioche"> Brioche</label><br>
+        <label><input type="radio" name="pao" value="integral"> Integral</label>
+      </fieldset>
+
+      <div class="group">
+        <label for="obs">Observações</label>
+        <textarea id="obs" name="obs" placeholder="Ex.: retirar cebola, maionese à parte..."></textarea>
+      </div>
+
+      <div class="actions">
+        <input type="submit" value="Finalizar Pedido">
+      </div>
+    </form>
+  </div>
+</body>
+</html>

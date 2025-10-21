@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercício 5 - Cadastro de Vaga de Estágio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Exercício 5 — Cadastro de Vaga de Estágio</h1>
+    <p class="desc">Formulário completo com regras de preenchimento.</p>
+
+    <form action="#" method="post" novalidate>
+      <div class="group">
+        <label for="empresa">Empresa</label>
+        <input id="empresa" name="empresa" type="text" placeholder="Nome da empresa" required>
+      </div>
+
+      <div class="group">
+        <label for="carga">Carga horária semanal (h)</label>
+        <input id="carga" name="carga" type="number" min="10" max="40" required>
+        <span class="helper">Entre 10 e 40 horas.</span>
+      </div>
+
+      <fieldset>
+        <legend>Modalidade</legend>
+        <label><input type="radio" name="modalidade" value="presencial" required> Presencial</label><br>
+        <label><input type="radio" name="modalidade" value="hibrido"> Híbrido</label><br>
+        <label><input type="radio" name="modalidade" value="remoto"> Remoto</label>
+      </fieldset>
+
+      <div class="group">
+        <label for="area">Área de atuação</label>
+        <select id="area" name="area" required>
+          <option value="" disabled selected>Selecione...</option>
+          <option value="desenvolvimento">Desenvolvimento</option>
+          <option value="dados">Dados</option>
+          <option value="infra">Infraestrutura</option>
+          <option value="design">Design</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <label for="descricao">Descrição da vaga</label>
+        <textarea id="descricao" name="descricao" minlength="30" maxlength="600" placeholder="Descreva as atividades, requisitos e benefícios (mín. 30, máx. 600 caracteres)" required></textarea>
+        <span class="helper">Se a modalidade for <strong>Presencial</strong>, lembre-se de informar a cidade na descrição.</span>
+      </div>
+
+      <div class="group">
+        <label for="contato">Contato do responsável</label>
+        <input id="contato" name="contato" type="text" placeholder="e-mail ou telefone" required>
+      </div>
+
+      <div class="actions">
+        <input type="submit" value="Publicar Vaga">
+        <input type="reset" value="Limpar">
+      </div>
+    </form>
+
+    <hr>
+    <p class="helper">Dica: valide o comprimento mínimo do texto (minlength) e as faixas numéricas.</p>
+  </div>
+</body>
+</html>

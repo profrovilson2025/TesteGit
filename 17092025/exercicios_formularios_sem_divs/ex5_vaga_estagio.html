@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercício 5 — Cadastro de Vaga de Estágio</title>
+</head>
+<body>
+  <h1>Exercício 5 — Cadastro de Vaga de Estágio</h1>
+
+  <form action="#" method="post" novalidate>
+    <label for="empresa">Empresa</label><br>
+    <input id="empresa" name="empresa" type="text" placeholder="Nome da empresa" required><br><br>
+
+    <label for="carga">Carga horária semanal (h)</label><br>
+    <input id="carga" name="carga" type="number" min="10" max="40" required><br>
+    <small>Entre 10 e 40 horas.</small><br><br>
+
+    <fieldset>
+      <legend>Modalidade</legend>
+      <label><input type="radio" name="modalidade" value="presencial" required> Presencial</label><br>
+      <label><input type="radio" name="modalidade" value="hibrido"> Híbrido</label><br>
+      <label><input type="radio" name="modalidade" value="remoto"> Remoto</label>
+    </fieldset>
+    <br>
+
+    <label for="area">Área de atuação</label><br>
+    <select id="area" name="area" required>
+      <option value="" disabled selected>Selecione...</option>
+      <option value="desenvolvimento">Desenvolvimento</option>
+      <option value="dados">Dados</option>
+      <option value="infra">Infraestrutura</option>
+      <option value="design">Design</option>
+    </select><br><br>
+
+    <label for="descricao">Descrição da vaga</label><br>
+    <textarea id="descricao" name="descricao" minlength="30" maxlength="600" placeholder="Descreva as atividades, requisitos e benefícios (mín. 30, máx. 600 caracteres)" required></textarea><br>
+    <small>Se a modalidade for <strong>Presencial</strong>, informe a cidade na descrição.</small><br><br>
+
+    <label for="contato">Contato do responsável</label><br>
+    <input id="contato" name="contato" type="text" placeholder="e-mail ou telefone" required><br><br>
+
+    <input type="submit" value="Publicar Vaga">
+    <input type="reset" value="Limpar">
+  </form>
+</body>
+</html>
